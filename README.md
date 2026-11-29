@@ -57,7 +57,7 @@ Requirements: Python ≥ 3.10 with `numpy`, `scipy`, `matplotlib` and Jupyter.
 
 ```bash
 pip install numpy scipy matplotlib jupyter
-jupyter notebook final.ipynb
+jupyter notebook edwards_anderson_3d.ipynb
 ```
 
 All random number generators are seeded, so results are reproducible. The Monte Carlo loops are pure Python: a full run takes about **30 minutes** on a recent laptop, mostly spent in the disorder average and in the lattice-size comparison.
@@ -65,9 +65,9 @@ All random number generators are seeded, so results are reproducible. The Monte 
 ## Repository structure
 
 ```
-final.ipynb   # the full analysis (code, plots, discussion)
-figures/      # figures used in this README, exported from the notebook
-LICENSE       # MIT license
+edwards_anderson_3d.ipynb  # the full analysis (code, plots, discussion)
+figures/                   # figures used in this README, exported from the notebook
+LICENSE                    # MIT license
 ```
 
 ## License
